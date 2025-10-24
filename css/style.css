@@ -1,0 +1,65 @@
+* { 
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav {
+    height: 70px;
+    background-color: gainsboro;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.nav input {
+    width: 60%;
+}
+
+#login-button {
+    background-color: cornflowerblue;
+    color: white;
+    border: solid black 2px;
+    padding: 8px 12px;
+    box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.384);
+}
+
+.main-content {
+    display: flex;
+}
+
+.definiciones {
+    flex: 2.5;
+}
+
+.animal {
+    border: solid black 2px;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.animal p{
+    margin: 10px 0;
+}
+
+.sidebar {
+    border: solid black 2px;
+    margin: 10px;
+    padding: 20px;
+    flex: 1.5;
+    height: fit-content;
+}
+
+.add-definicion {
+    margin-top: 10px;
+    width: 55%;
+    background-color: green;
+    height: 30px;
+    color: white;
+    box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.384);
+}
+
+.like-button {
+    box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.384);
+}
